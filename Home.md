@@ -3,4 +3,6 @@
 Home Page
 
 [1. Problem 1](https://github.com/oconnorac/fantasy-football-success-predictor/wiki/Problem-1:-Helping-people-to-decide-who-to-draft-in-their-fantasy-football-leagues)  
-[2. Problem 2](https://github.com/oconnorac/fantasy-football-success-predictor/wiki/Problem-2:--Recommending-waiver-wire-pickups)
+[2. Problem 2](https://github.com/oconnorac/fantasy-football-success-predictor/wiki/Problem-2:--Recommending-waiver-wire-pickups)  
+[3. Problem 3](https://github.com/oconnorac/fantasy-football-success-predictor/wiki/Problem-3:-Making-starting-lineup-suggestions)
+[4. ]()
