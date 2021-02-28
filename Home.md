@@ -1,1 +1,3 @@
-Welcome to the fantasy-football-success-predictor wiki!
+# Fantasy Football Predictor Wiki
+
+Home Page
