@@ -20,6 +20,7 @@ Ermina has experience working with SQL and data analysis. Being new to Data Scie
 * Sharpen Python programming skills;
 * Utilize data to innovate without crossing ethical boundaries;
 * Understand different machine learning algorithms and where best to apply them;
+
 Throughout this course she is hoping to discover where her strengths lie so she can focus on those areas. 
 
 # Yaphet
