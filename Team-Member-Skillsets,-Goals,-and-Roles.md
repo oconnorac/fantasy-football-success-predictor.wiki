@@ -1,6 +1,6 @@
 # Griffin
 
-Griffin is experienced in managing data analytics projects. In other words, Griffin knows a little bit about a lot. Griffin has some experience with Python but no where near proficient. 
+Griffin is experienced in managing data analytics projects. In other words, Griffin knows a little bit about a lot. Griffin has some experience with Python but nowhere near proficient. 
 
 Through this program, Griffin hopes to...
 * Become proficient in Python
@@ -13,6 +13,14 @@ Through this program, Griffin hopes to...
 
 
 # Ermina
+
+Ermina has experience working with SQL and data analysis. Being new to Data Science, Ermina's hope for this program is to gain skills in the following areas:
+* Familiarization with the Data Science Pipeline;
+* Gain hands on experience with data ingestion and wrangling;
+* Sharpen Python programming skills;
+* Utilize data to innovate without crossing ethical boundaries;
+* Understand different machine learning algorithms and where best to apply them;
+Throughout this course she is hoping to discover where her strengths lie so she can focus on those areas. 
 
 # Yaphet
 
