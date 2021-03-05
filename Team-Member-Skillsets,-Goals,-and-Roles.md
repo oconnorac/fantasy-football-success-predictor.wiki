@@ -1,5 +1,17 @@
 # Griffin
 
+Griffin is experienced in managing data analytics projects. In other words, Griffin knows a little bit about a lot. Griffin has some experience with Python but no where near proficient. 
+
+Through this program, Griffin hopes to...
+* Become proficient in Python
+* Use Python to visualize data/story tell with data
+* Learn more on database management
+* Deepen understanding of statistics
+* Confidently perform regression analysis
+* Sharpen skills in data cleansing/manipulation
+* Start to build programming and machine learning skills
+
+
 # Ermina
 
 # Yaphet
